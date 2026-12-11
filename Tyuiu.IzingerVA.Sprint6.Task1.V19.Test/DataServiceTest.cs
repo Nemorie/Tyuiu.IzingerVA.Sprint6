@@ -11,7 +11,7 @@ namespace Tyuiu.IzingerVA.Sprint6.Task1.V19.Test
         {
             DataService ds = new DataService();
 
-            int startValue = -5;
+            int startValue = -5; 
             int stopValue = 5;
 
             double[] wait = new double[]
