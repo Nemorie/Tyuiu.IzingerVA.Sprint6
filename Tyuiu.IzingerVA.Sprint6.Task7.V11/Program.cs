@@ -6,7 +6,7 @@ namespace Tyuiu.IzingerVA.Sprint6.Task7.V11
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new FormMain());
+            Application.Run(new FormMain()); 
         }
     }
 }
